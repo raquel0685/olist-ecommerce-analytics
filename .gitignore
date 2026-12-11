@@ -1,0 +1,36 @@
+# Raw and processed datasets
+data/raw/*
+data/cleaned/*
+
+# Compressed files
+*.zip
+
+# Database backups
+*.backup
+*.dump
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.pgpass
+pgpass.conf
+
+# Local VS Code settings
+.vscode/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Power BI temporary files
+*.pbix.tmp
+*.pbit.tmp
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
